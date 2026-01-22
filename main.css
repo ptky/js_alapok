@@ -1,0 +1,35 @@
+main {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    background-color: rgb(223, 237, 247);
+}
+
+#szamlaloszoveg, #darab {
+    display:none;
+}
+
+aside {
+    margin: auto;
+    margin-top: 50px;
+    text-align: center;
+    padding: 10px;
+    max-width: 500px;
+    border: black solid 2px;
+}
+
+img {
+    max-width: 100%;
+}
+
+button {
+    border: solid black 1px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
